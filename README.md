@@ -16,7 +16,7 @@ Cryptographic Encryption Vault is a Python-based security tool that encrypts and
 
 ## Technologies Used
 
-- Python 3
+- Python 
 - Cryptography (Fernet)
 - OS Module
 
